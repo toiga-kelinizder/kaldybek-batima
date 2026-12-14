@@ -9,10 +9,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bad+Script&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:"Toi Vibes KZ";src:url(fonts/ToiVibesKZ.woff2) format("woff2");font-display:swap}
 /* VOICE: нәзік, салтанатты, жылы — қолмен жасалған тойға шақыру
    IDEA: конвертпен келетін гүлді шақыру картасы; ашқанда әуен басталады
    PICTURE: бұрыштарда қызғылт пион мен жапырақ шоқтары, баяу ұшқан гүл жапырақтары
-   COLOUR and TYPE: ақ + раушан қызғылт + шампань алтын; Bad Script есімдерге, Cormorant тақырыптарға, Montserrat мәтінге
+   COLOUR and TYPE: ақ + раушан қызғылт + шампань алтын; Toi Vibes KZ (Great Vibes + қазақ әріптері) есімдерге, Cormorant тақырыптарға, Montserrat мәтінге
    LAYOUT: конверт → толық экран шақыру → мәтін арка-картада → күнтізбе мен санақ → мекенжай → растау → соңы */
 :root{color-scheme:light dark;
 --bg:light-dark(#fffdfc,#191114);--ink:light-dark(#3d2a2f,#f3e7e4);--mute:light-dark(#8a6f74,#c2a9ad);
@@ -26,7 +27,7 @@ body.locked{overflow:hidden}
 .band{padding:clamp(56px,8vw,110px) max(5vw,16px);position:relative}
 .wrap{max-width:780px;margin:0 auto;text-align:center}
 h2{font:600 clamp(32px,5vw,46px)/1.1 "Cormorant Garamond",Georgia,serif;margin:0 0 14px;color:var(--rose);text-wrap:balance}
-.script{font-family:"Bad Script",cursive;font-weight:400}
+.script{font-family:"Toi Vibes KZ","Bad Script",cursive;font-weight:400}
 .divider{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--gold);margin:18px auto}
 .divider::before,.divider::after{content:"";height:1px;width:min(90px,22vw);background:linear-gradient(90deg,transparent,currentColor)}
 .divider::after{transform:scaleX(-1)}
@@ -39,10 +40,10 @@ h2{font:600 clamp(32px,5vw,46px)/1.1 "Cormorant Garamond",Georgia,serif;margin:0
 .envelope{position:relative;width:min(340px,84vw);aspect-ratio:3/2;perspective:900px}
 .envelope .back{position:absolute;inset:0;background:linear-gradient(160deg,#f7e3e0,#ecc9c5);border-radius:8px;box-shadow:0 24px 50px -18px rgba(110,50,60,.45)}
 .envelope .letter{position:absolute;left:7%;right:7%;top:8%;bottom:8%;background:#fffdfb;border-radius:4px;display:grid;place-items:center;transition:transform 1s cubic-bezier(.3,.7,.3,1) .45s;box-shadow:0 2px 8px rgba(0,0,0,.08)}
-.envelope .letter span{font:clamp(30px,8vw,40px)/1 "Bad Script",cursive;color:#a24c5d}
+.envelope .letter span{font:clamp(34px,9vw,46px)/1 "Toi Vibes KZ","Bad Script",cursive;color:#a24c5d}
 .envelope .front{position:absolute;inset:0;border-radius:8px;background:linear-gradient(150deg,#f3d6d2,#e8bfba);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%)}
 .envelope .flap{position:absolute;inset:0 0 auto 0;height:62%;background:linear-gradient(180deg,#efcdc8,#e3b5b0);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s ease;z-index:2}
-.envelope .seal{position:absolute;left:50%;top:62%;translate:-50% -50%;width:66px;height:66px;border-radius:50%;z-index:3;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#c46a79,#8e3546 70%);box-shadow:0 4px 10px rgba(80,20,30,.4),inset 0 0 0 4px rgba(255,255,255,.12);color:#f8e1d9;font:26px/1 "Bad Script",cursive;transition:opacity .3s}
+.envelope .seal{position:absolute;left:50%;top:62%;translate:-50% -50%;width:66px;height:66px;border-radius:50%;z-index:3;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#c46a79,#8e3546 70%);box-shadow:0 4px 10px rgba(80,20,30,.4),inset 0 0 0 4px rgba(255,255,255,.12);color:#f8e1d9;font:26px/1 "Toi Vibes KZ","Bad Script",cursive;transition:opacity .3s}
 .env.open .flap{transform:rotateX(180deg);z-index:0}
 .env.open .seal{opacity:0}
 .env.open .letter{transform:translateY(-55%)}
@@ -60,7 +61,7 @@ h2{font:600 clamp(32px,5vw,46px)/1.1 "Cormorant Garamond",Georgia,serif;margin:0
 .flora.bl{bottom:-24px;left:-24px;transform:scaleY(-1) rotate(10deg)}
 .hero-in{position:relative;z-index:2;display:grid;justify-items:center;gap:6px}
 .label{font-size:14px;color:var(--mute);letter-spacing:.02em}
-.names{margin:6px 0 0;font:400 clamp(60px,13vw,120px)/1.1 "Bad Script",cursive;color:var(--rose);text-wrap:balance}
+.names{margin:6px 0 0;font:400 clamp(70px,15.5vw,140px)/1.12 "Toi Vibes KZ","Bad Script",cursive;color:var(--rose);text-wrap:balance}
 .names .amp{display:block;font-size:.45em;color:var(--gold);line-height:1;margin:.05em 0}
 .when{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;margin-top:10px;font:600 clamp(20px,3.6vw,28px)/1.2 "Cormorant Garamond",serif}
 .when i{width:6px;height:6px;border-radius:50%;background:var(--gold)}
@@ -73,7 +74,7 @@ h2{font:600 clamp(32px,5vw,46px)/1.1 "Cormorant Garamond",Georgia,serif;margin:0
 .arch::before{content:"";position:absolute;inset:8px;border:1px solid var(--line);border-radius:312px 312px 12px 12px;pointer-events:none}
 .lead{font:500 clamp(21px,3vw,26px)/1.5 "Cormorant Garamond",Georgia,serif;margin:0 auto;max-width:34ch;text-wrap:balance}
 .hosts{margin:0;color:var(--mute);font-size:14px}
-.hosts strong{display:block;font:400 clamp(38px,6vw,52px)/1.2 "Bad Script",cursive;color:var(--ink);margin-top:2px}
+.hosts strong{display:block;font:400 clamp(44px,7vw,60px)/1.25 "Toi Vibes KZ","Bad Script",cursive;color:var(--ink);margin-top:2px}
 
 /* calendar + countdown */
 .soft{background:var(--blush)}
